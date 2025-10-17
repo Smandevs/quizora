@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    width: 100%;
+    overflow: hidden;
+    /* background-color: rgb(234, 244, 255); */
+}
+.logo img{
+    width: 20%;
+    margin-left: 80px;
+    margin-top: -100px;
+}
+
+ul{
+    display: flex;
+    justify-content: end;
+    margin-right: 80px;
+    margin-top: -200px;
+}
+ul li {
+    list-style: none;
+    margin-right: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: 700;
+}
+ul li a {
+    /* color: rgb(38, 85, 85); */
+    color: rgb(55, 55, 88);
+    text-decoration: none;
+}
+h1 {
+    margin-top: 120px;
+    margin-left: 100px;
+    margin-bottom: 20px;
+    color: rgb(55, 55, 88);
+    /* color: navy; */
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 75px;
+    /* font-weight: bolder; */
+    /* width: 100%; */
+}
+p {
+    color: #2b4e79dc;
+    /* color: rgb(55, 55, 88); */
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 21px;
+    font-weight: 600;
+    margin-left: 100px;
+    line-height: 40px;
+    width: 70%;
+}
+#hhh {
+    display: flex;
+    margin-top: 50px;
+}
+.div-img img{
+    width: 120%;
+    margin-top: 100px;
+    margin-left: -200px;
+}
+button {
+    margin-left: 100px;
+    color: #fff;
+    /* background-color: blue; */
+    background-color: rgb(49, 128, 231);
+    width: 30%;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+    font-weight: 600;
+    padding: 20px;
+    border: none;
+    border-radius: 22px;
+    margin-top: 20px;
+    /* height: 80px; */
+}
+
+/* footer {
+    position: relative;
+    display: flex;
+    background-color: rgb(49, 128, 231);
+    margin-top: 100px;
+    height: 90px;
+}
+footer img {
+    position: absolute;
+    width: 200px;
+     margin-top: -100px;
+    display: block;
+    margin: 0 auto; 
+}
+*/
+.icons a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 30px;
+}
+.icons{
+    display: flex;
+    gap: 10px;
+    margin-left: 500px;
+}
+
+footer{
+    width: 100%;
+    height: 80px;
+    background-color: rgb(49, 128, 231);
+    margin-top: 78px;
+}
+footer img{
+    width: 180px;
+    margin-left: 50px;
+    
+}
+footer{
+    display: flex;
+    align-items: center;
+}
+.contains {
+    display: flex;
+}
+.contains p {
+    margin-left: 450px;
+    color: #fff;
+}

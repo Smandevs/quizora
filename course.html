@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="Photoroom-20251016_122332.png" type="image/x-icon">
+    <script src="https://kit.fontawesome.com/2539c09690.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="course.css">
+
+    <title>Course Page</title>
+</head>
+
+<body>
+<div>
+    <section id="courses">
+        <div id="first_div">
+            <h3>Courses</h3>
+            <div class="search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" name="Course Search" placeholder="Course Search">
+            </div>
+        </div>
+        <div id="second_div">
+            <div class="file">
+                <div class="file-icon">
+                    <i class="fa-regular fa-file"></i>
+                </div>
+                <span>Machine Learning</span>
+            </div>
+            <div class="file">
+                <div class="file-icon">
+                    <i class="fa-regular fa-file"></i>
+                </div>
+                <span>Data Structure</span>
+            </div>
+            <div class="file">
+                <div class="file-icon">
+                    <i class="fa-regular fa-file"></i>
+                </div>
+                <span>Algorithms</span>
+            </div>
+            <div class="file">
+                <div class="file-icon">
+                    <i class="fa-regular fa-file"></i>
+                </div>
+                <span>Introduction to philosophy</span>
+            </div>
+            <div class="file">
+                <div class="file-icon">
+                    <i class="fa-regular fa-file"></i>
+                </div>
+                <span>Artificial Intelligence</span>
+            </div>
+        </div>
+        <div id="add_file">
+            <i class="fa-solid fa-plus"></i>
+        </div>
+    </section>
+
+
+
+
+    <section id="pop-up" style="display: none;">
+        <div class="pop-up-body">
+            <form action="">
+                <i class="fa-solid fa-xmark" id="close_pop_up"></i>
+                <h3>Add New Course</h3>
+                <label for="course_name">Course Name:</label>
+                <input type="text" name="course_name" id="course_name" placeholder="Course Name">
+                <label for="upload_file">Upload Course File:</label>
+                <input type="file" name="upload_file" id="upload_file">
+                <!-- <button type="submit">Add Course</button> -->
+            </form>
+        </div>
+        <script src="course.js"></script>
+    </section>
+</div>
+</body>
+
+</html>

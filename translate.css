@@ -1,0 +1,85 @@
+:root {
+    --primary-color: rgb(49, 128, 231);
+    --secondary-color: white;
+    --button-hover: rgb(0, 64, 168);
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+#translate {
+    width: 100%;
+    text-align: center;
+}
+
+#nav {
+    background-color: var(--primary-color);
+    height: 10rem;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+    color: var(--secondary-color);
+    text-align: center;
+    align-content: center;
+}
+
+#nav h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+#nav span {
+    font-size: 1rem;
+    font-weight: 200;
+}
+
+.search {
+    background-color: var(--secondary-color);
+    width: 50%;
+    display: flex;
+    align-items: center;
+    height: 3rem;
+    border-radius: 10px;
+    padding-left: 2rem;
+    margin: auto;
+    /* align-content: center;
+    text-align: center; */
+}
+
+#tran_body {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    align-items: justify;
+    padding: 4rem;
+}
+
+#tran_body label {
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: grey;
+}
+
+#tran_body select {
+    height: 2.5rem;
+    width: 40rem;
+    border-radius: 10px;
+}
+
+button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    height: 2.5rem;
+    width: 20rem;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--button-hover);
+}

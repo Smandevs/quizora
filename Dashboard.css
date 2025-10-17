@@ -23,7 +23,7 @@ body{
     position: relative;
     display: flex;
     gap: 4%;
-    height: 120vh;
+    height:150vh;
 }
 /* -----------------------side bar design---------------------------- */
 .sidebar-sha{
