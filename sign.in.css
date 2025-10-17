@@ -1,0 +1,82 @@
+body{
+    margin: 20px auto;
+    padding: 0px;
+    background-color: rgb(234, 244, 255);
+
+}
+
+.img_div{
+    text-align: center;
+}
+form img{
+    margin-top: 30px;
+    height: 50px;
+  bottom: 0px;
+}
+
+form{
+    padding: 10px;
+    margin: 30px auto;
+    background-color: white;
+    height: 500px;
+    width: 500px;
+    border-radius: 20px;
+    align-items: center;
+}
+
+form h1{
+    /* margin-top: 50px; */
+    text-align: center;
+    padding: 10px;
+    color: rgb(26, 43, 80);
+    font-size: 28px;
+}
+
+input{
+    margin: 20px auto;
+    display: block;
+    height: 50px;
+    width: 400px;
+   border: 1px solid black;
+   border-radius: 8px;
+   outline-color: rgb(93, 93, 221);
+
+}
+
+input::placeholder{
+    font-size: 18px;
+    padding: 15px;
+}
+
+.forget_btn{
+    text-decoration: none;
+    color: rgb(158, 10, 10);
+    padding: 10px;
+    margin-left: 320px;
+    font-size: 18px;
+}
+
+
+.btn{
+    background-color: rgb(93, 93, 221);
+    border: none;
+    height: 55px;
+    width: 400px;
+    color: white;
+    font-size: 18px;
+}
+
+.btn:hover{
+    background-color: rgb(0, 64, 168);
+}
+
+form p{
+    text-align:center;
+    font-size: 18px;
+    color:  rgb(26, 43, 80);
+}
+
+form a{
+    text-decoration: none;
+
+}
