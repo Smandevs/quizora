@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="Dashboard.css">
+     <script src="https://kit.fontawesome.com/d5149fbb6e.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="body-sha">
+        <div class="section-divide-sha">
+            <div class="sidebar-sha">
+                <div class="sidebar-head-section-sha">
+                    <div>
+                        <i class="fa-solid fa-user "></i>
+                    </div>
+                    <h2>Student</h2>
+                </div>
+                <div>
+                    <div class="sidebar-links-sha opt" data-page="dashboard">
+                        <i class="fa-solid fa-house"></i>
+                        <p>Dashboard</p>
+                    </div>
+                    <div class="sidebar-links-sha opt" data-page="courses">
+                        <i class="fa-solid fa-book"></i>
+                        <p>Courses</p>
+                    </div>
+                    <div class="sidebar-links-sha opt" data-page="notes">
+                        <i class="fa-solid fa-book"></i>
+                        <p>Notes & Quizzes</p>
+                    </div>
+                    <!-- <div class="sidebar-links-sha opt" data-page="notes">
+                        <i class="fa-solid fa-book"></i>
+                        <p>Quizzes</p>
+                    </div> -->
+                </div>
+            </div>
+        <div class="page-container"><!-- page container-->
+            <div id="dashboard" class="page active" >
+                    <div class="sidebar-content-sha">
+                <div class="sidebar-content-header-sha">
+                    <h1>Dashboard</h1>
+                    <p>Welcome, user</p>
+                </div>
+                <div class="sidebar-content-main-body-sha">
+                    <div class="sidebar-content-main-sub1-sha">
+                        <div class="current-course-box-sha">
+                            <h3>current Course</h3>
+                            <div class="flex-sha">
+                                <div class="s-logo">
+                                    <div></div>
+                                </div>
+                                <div class="course-sha">
+                                    <h3>Machine Learning</h3>
+                                    <div class="loader">
+                                        <div class="value"></div>
+                                    </div>
+                                    <p class="percentage">65% completed</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recent-activity-box-sha">
+                            <h3 class="shift-left">Recent Activity</h3>
+                            <ul>
+                                <li>Uploaded notes</li>
+                                <li>took a quiz</li>
+                                <li>Summarize notes</li>
+                                <li>translated notes</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="sidebar-content-main-sub2-sha">
+                        <div class="sidebar-content-main-sub1-box-sha">
+                            <h3>Translate Notes</h3>
+                            <a href="#" class="link-sha"><div class="blue-btn">Translate</div></a>
+                        </div>
+                        <div class="sidebar-content-main-sub1-box-sha">
+                            <h3>Q&A</h3>
+                            <a href="Questtion.html" class="link-sha"><div class="blue-btn">Ask a question</div> </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+            <!-- next page -->
+<div id="notes" class="page " >
+    <div class="note-design">
+    <div class="isaac">
+        <h2 class="title">Lecture Notes</h2>
+        <div class="notes">
+            <h3>Course Notes</h3>
+            <div class="notes-placeholder">
+                <ol>
+                    <li>CSC 301 - Dijkstra algorithm and algebraic structure</li>
+                    <li>CSC 361 - Object Oriented Programming</li>
+                    <li>COS 102 - Problem Solving Techniques</li>
+                </ol>
+            </div>
+            <button class="btn-click">Summarize</button>
+        </div>
+        <div class="notes">
+            <h3>Quiz</h3>
+            <p class="question">What is an array?</p>
+            <div class="options">
+                <label><input type="radio" name="quiz">A data structure</label>
+                <label><input type="radio" name="quiz">A sorting algorithm</label>
+                <label><input type="radio" name="quiz">A network protocol</label>
+            </div>
+            <button class="btn-click">Generate Quiz</button>
+        </div>
+    </div>
+    </div>
+</div>
+
+<!-- ----------------coures page -->
+            
+        </div>
+    </div>
+    <script>
+        const siderbarItems = document.querySelectorAll(".opt");
+        const pages = document.querySelectorAll(".page")
+
+        siderbarItems.forEach(item =>{
+            item.addEventListener("click", ()=>{
+                // remove active class from all pages
+                pages.forEach(p => p.classList.remove('active'));
+                // add active class to the target page
+                const target = item.getAttribute('data-page');
+                document.getElementById(target).classList.add('active')
+            })
+
+        })
+    </script>
+</body>
+</html>

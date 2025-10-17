@@ -1,0 +1,310 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+}
+/* default css styling */
+:root{
+    --main-color-white: rgb(255, 255, 255);
+    --main-color-white-a: rgba(255, 255, 255, 0.329);
+    --main-color-blue: rgb(49,128,231);
+    --main-color-sec-blue: rgba(99, 160, 211, 0.253);
+}
+
+/* ___________________special styling */
+
+/* -------------------------- */
+.body-sha{
+    /* width: 100%; */
+    padding: 40px 20px;
+    background-color: var(--main-color-sec-blue);
+}
+.section-divide-sha{
+    position: relative;
+    display: flex;
+    gap: 4%;
+    height: 120vh;
+}
+/* -----------------------side bar design---------------------------- */
+.sidebar-sha{
+    width: 20%;
+    background-color: var(--main-color-white-a);
+    height: 80vh;
+    border-radius: 10px;
+    padding: 30px 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1),
+                0 4px 8px rgba(0, 0, 0, 0.1),
+                0 8px 16px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 40px;
+
+}
+.sidebar-head-section-sha{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    padding-left: 20px;
+}
+
+.sidebar-head-section-sha div{
+    width: 40px;
+    height: 40px;
+    background-color: var(--main-color-blue);
+    color: var(--main-color-white);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sidebar-links-sha{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 3px 20px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    transition: padding-left 0.4s ease;
+}
+.sidebar-links-sha:hover{
+    background-color: var(--main-color-blue);
+    color: var(--main-color-white);
+    padding-left: 40px;
+}
+.sidebar-links-sha i{
+    color: var(--main-color-blue);
+}
+.sidebar-links-sha:hover i{
+    color: var(--main-color-white);
+}
+
+/* -------------------------main dashboard content */
+.sidebar-content-sha{
+    
+    height: 200px;
+}
+.sidebar-content-header-sha{
+    width: 100%;
+}
+.sidebar-content-header-sha h1{
+    font-weight: 600;
+}
+.sidebar-content-main-body-sha{ /* main content grid*/
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+/* __________________ */
+.current-course-box-sha{
+    background-color: var(--main-color-white-a);
+    border-radius: 10px;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1),
+                0 4px 8px rgba(0, 0, 0, 0.1),
+                0 8px 16px rgba(0, 0, 0, 0.1);
+}
+.recent-activity-box-sha{
+    background-color: var(--main-color-white-a);
+    border-radius: 10px;
+    padding: 15px 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1),
+                0 4px 8px rgba(0, 0, 0, 0.1),
+                0 8px 16px rgba(0, 0, 0, 0.1);
+}
+/* _____________ */
+.sidebar-content-main-sub1-box-sha{
+    background-color: var(--main-color-white-a);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1),
+                0 4px 8px rgba(0, 0, 0, 0.1),
+                0 8px 16px rgba(0, 0, 0, 0.1);
+}
+.sidebar-content-main-sub1-box-sha{
+    background-color: var(--main-color-white-a);
+    border-radius: 10px;
+    padding: 20PX;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1),
+                0 4px 8px rgba(0, 0, 0, 0.1),
+                0 8px 16px rgba(0, 0, 0, 0.1);
+}
+.blue-btn{
+    background-color: var(--main-color-blue);
+    padding: 10px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
+.blue-btn:hover{
+    background-color: rgb(2, 29, 73);
+}
+.link-sha{
+    text-decoration: none;
+    color: white;
+}
+/* -----------------------completing value-------------------- */
+.flex-sha{
+    display: flex;
+    gap: 10px;
+    align-items:start;
+}
+.s-logo{
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--main-color-blue);
+    border-radius: 10px;
+}
+.s-logo div{
+    width: 20px;
+    height: 20px;
+    border: 1px solid white;
+    border-radius: 5px;
+}
+.course-sha{
+    position: relative;
+    top: -10px;
+    width: 100%;
+}
+.loader{
+    width: 100%;
+    height: 10px;
+    background-color: var(--main-color-sec-blue);
+    border-radius: 15px;
+}
+
+.value{
+    width: 65%;
+    height: 10px;
+    border-radius: 15px;
+    background-color: var(--main-color-blue);
+    animation: increase 1s ease;
+}
+.percentage{
+    font-weight: 400;
+    color: gray;
+}
+
+/* _____________________________page js styling_________________________ */
+.page-container{
+    position: relative;
+    width: 70%;
+}
+.page{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+.page.active{
+    opacity: 1;
+    z-index: 10;
+}
+
+/* ----------------------------notes and quizes design----------------------- */
+
+.note-design{
+  background-color: #eaf4ff;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 0;
+}
+/* Main Wrapper */
+.isaac {
+  width: 500px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  padding: 20px;
+}
+
+/* Title */
+.title {
+  text-align: left;
+  color: #1A2B50;
+  font-size: 22px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* Card Section */
+.notes {
+  background-color: #f8faff;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 20px;
+  box-shadow: inset 0 0 0 1px #e5e7eb;
+}
+
+/* Card Headers */
+.isaac h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #1A2B50;
+}
+
+/* Placeholder for Notes */
+.notes-placeholder {
+  height: 80px;
+  background: linear-gradient(to bottom, #eef2ff 20%, #e0e7ff 80%);
+  border-radius: 8px;
+  padding: 5px 0px;
+  margin-bottom: 12px;
+}
+
+/* Buttons */
+.btn-click {
+  display: block;
+  width: 100%;
+  background-color: rgb(49, 128, 231);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-click:hover {
+  background-color: rgb(0, 64, 168);
+}
+
+/* Quiz Section */
+.question {
+  margin-bottom: 12px;
+  color: #1A2B50;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.options label {
+  display: block;
+  margin-bottom: 8px;
+  color: #374151;
+  font-size: 14px;
+}
+
+input[type="radio"] {
+  margin-right: 6px;
+}
+
+/* ------------------keyFrames-------------------- */
+@keyframes increase{
+    from{
+        width: 0%;
+    }
+    to{
+        width: 65%;
+    }
+}
